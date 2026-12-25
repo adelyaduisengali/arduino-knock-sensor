@@ -43,7 +43,8 @@ jumper wires · USB cable
 ## Demo
 **Real hardware (turn on the sound 🔊):**
 
-VIDEO_HERE
+
+https://github.com/user-attachments/assets/7807b2f5-4a9a-4029-9e7f-377b728b1256
 
 **Serial Plotter – each knock appears as a peak above the threshold line:**
 
