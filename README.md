@@ -47,17 +47,17 @@ VIDEO_HERE
 
 **Serial Plotter – each knock appears as a peak above the threshold line:**
 
-![Serial Plotter](serial-plotter.png)
+![Serial Plotter](serial-plotter.jpg)
 
 **Real circuit:**
 
-![Real circuit](circuit-real.jpg)
+![Real circuit](circuit-real_piezo.jpg)
 
 **Tinkercad wiring and schematic:**
 
-![Tinkercad circuit](circuit-tinkercad.png)
+![Tinkercad circuit](circuit-tinkercad.piezo.jpg)
 
-![Schematic](schematic.png)
+![Schematic](schematic.piezo.jpg)
 
 > Knocks cannot be simulated in Tinkercad, so the simulation shows only the
 > wiring. The working system is shown in the real-hardware video.
